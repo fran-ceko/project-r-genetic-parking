@@ -1,0 +1,611 @@
+Loading net-file from 'in/most.net.xml' ... done (528ms).
+Warning: State was written at a different time=10:00:00.00 than the begin time 14400 (set option load-state.offset to force a different begin)!
+Loading additional-files from 'in/add/most.poly.xml' ... done (420ms).
+Loading additional-files from 'in/add/most.busstops.add.xml' ... done (21ms).
+Loading additional-files from 'in/add/most.trainstops.add.xml' ... done (16ms).
+Loading additional-files from 'in/add/most.parking.allvisible.add.xml' ... done (50ms).
+Loading additional-files from 'in/add/most.parking.markers.add.xml' ... done (2ms).
+Loading additional-files from 'in/add/basic.vType.xml' ... done (1ms).
+Loading state from 'state/most.10h.xml.gz' ... done (1810ms).
+Loading route-files incrementally from 'in/route/most.buses.flows.xml'
+Loading route-files incrementally from 'in/route/most.trains.flows.xml'
+Loading route-files incrementally from 'in/route/most.pedestrian.rou.xml'
+Loading route-files incrementally from 'in/route/most.commercial.rou.xml'
+Loading route-files incrementally from 'in/route/most.special.rou.xml'
+Loading route-files incrementally from 'in/route/most.highway.flows.xml'
+Loading done.
+Simulation started with time: 10:00:00.00.
+Warning: Vehicle 'pedestrian_GW2-1_653_tr' ends teleporting on edge '-152775#0', time=10:00:26.50.
+Warning: Ignoring stop at '131084' until 09:11:14.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131210' until 09:12:17.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131081' until 09:13:18.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131111' until 09:14:18.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131083' until 09:15:16.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131052' until 09:16:26.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131051' until 09:17:26.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131060' until 09:18:18.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131063' until 09:19:33.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131064' until 09:21:30.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131133' until 09:22:38.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131061' until 09:23:40.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131123' until 09:24:32.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131119' until 09:26:12.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Ignoring stop at '131122' until 09:27:16.00 for vehicle 'bus_6:Fontvieille.20'.
+Warning: Number of stops for public transport line '6:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131054' until 09:18:02.00 for vehicle 'train_M0:France.15'.
+Warning: Ignoring stop at '131032' until 09:25:52.00 for vehicle 'train_M0:France.15'.
+Warning: Ignoring stop at '131028' until 09:34:05.00 for vehicle 'train_M0:France.15'.
+Warning: Ignoring stop at '131114' until 09:42:11.00 for vehicle 'train_M0:France.15'.
+Warning: Ignoring stop at '131025' until 09:48:51.00 for vehicle 'train_M0:France.15'.
+Warning: Number of stops for public transport line 'M0:France' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131171' until 09:26:48.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131173' until 09:27:56.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131174' until 09:29:13.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131162' until 09:30:36.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131177' until 09:32:09.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131178' until 09:33:07.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131180' until 09:34:25.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131182' until 09:35:29.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131185' until 09:36:37.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131186' until 09:37:35.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131188' until 09:38:47.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131116' until 09:40:21.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131043' until 09:43:54.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131190' until 09:47:06.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131191' until 09:48:40.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131194' until 09:50:01.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131161' until 09:50:58.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131157' until 09:52:23.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131156' until 09:53:28.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131154' until 09:54:28.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131151' until 09:55:27.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131146' until 09:56:51.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131149' until 09:58:03.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131148' until 09:58:58.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131143' until 10:00:03.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131142' until 10:01:32.00 for vehicle 'bus_100:Menton.21'.
+Warning: Ignoring stop at '131072' until 10:02:39.00 for vehicle 'bus_100:Menton.21'.
+Warning: Number of stops for public transport line '100:Menton' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131140' until 09:27:54.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131069' until 09:29:11.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131073' until 09:30:18.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131144' until 09:31:44.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131145' until 09:32:52.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131147' until 09:34:18.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131150' until 09:35:10.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131153' until 09:36:23.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131155' until 09:37:24.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131160' until 09:38:46.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131158' until 09:39:52.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131193' until 09:41:10.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131192' until 09:42:10.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131164' until 09:44:20.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131129' until 09:46:29.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131090' until 09:48:23.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131061' until 09:50:28.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131074' until 09:52:00.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131187' until 09:54:06.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131184' until 09:55:18.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131183' until 09:56:23.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131181' until 09:57:26.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131179' until 09:59:36.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131068' until 10:00:39.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131176' until 10:02:15.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131175' until 10:03:31.00 for vehicle 'bus_100:Nice.21'.
+Warning: Ignoring stop at '131172' until 10:04:53.00 for vehicle 'bus_100:Nice.21'.
+Warning: Number of stops for public transport line '100:Nice' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131117' until 09:37:00.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131119' until 09:41:25.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131045' until 09:44:26.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131093' until 09:45:18.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131094' until 09:46:13.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131097' until 09:47:24.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131092' until 09:48:26.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131058' until 09:50:21.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131091' until 09:51:31.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131098' until 09:52:53.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131048' until 09:54:14.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131120' until 09:55:16.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131099' until 09:56:13.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131136' until 09:57:18.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Ignoring stop at '131050' until 09:58:10.00 for vehicle 'bus_2:Jardin.22'.
+Warning: Number of stops for public transport line '2:Jardin' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131138' until 09:38:12.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131049' until 09:39:37.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131139' until 09:40:16.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131070' until 09:41:21.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131113' until 09:42:20.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131080' until 09:43:40.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131202' until 09:45:03.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131063' until 09:46:37.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131064' until 09:48:35.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131133' until 09:49:46.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131061' until 09:51:09.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131123' until 09:51:59.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Ignoring stop at '131085' until 09:53:30.00 for vehicle 'bus_2:Monaco.22'.
+Warning: Number of stops for public transport line '2:Monaco' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131089' until 09:38:54.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131103' until 09:40:13.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131059' until 09:41:25.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131102' until 09:42:16.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131203' until 09:43:16.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131189' until 09:44:46.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131116' until 09:46:46.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131101' until 09:52:50.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131036' until 09:53:46.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131080' until 09:55:00.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131202' until 09:56:02.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131058' until 09:57:49.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131062' until 09:58:47.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131130' until 09:59:53.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131128' until 10:00:53.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Ignoring stop at '131126' until 10:02:04.00 for vehicle 'bus_4:SaintRoman.22'.
+Warning: Number of stops for public transport line '4:SaintRoman' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131086' until 09:39:30.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131082' until 09:41:22.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131164' until 09:42:24.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131134' until 09:43:34.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131125' until 09:44:56.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131129' until 09:45:55.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131135' until 09:47:06.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131091' until 09:48:24.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131098' until 09:49:45.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131048' until 09:51:04.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131100' until 09:52:11.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131046' until 09:53:16.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131047' until 09:54:18.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131119' until 09:56:57.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Ignoring stop at '131122' until 09:58:00.00 for vehicle 'bus_4:Fontvieille.22'.
+Warning: Number of stops for public transport line '4:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131084' until 09:40:20.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131210' until 09:41:24.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131081' until 09:42:25.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131111' until 09:43:26.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131083' until 09:44:23.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131052' until 09:45:32.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131051' until 09:46:31.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131060' until 09:47:23.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131058' until 09:49:17.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131091' until 09:50:40.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131098' until 09:51:58.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131048' until 09:53:17.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131204' until 09:54:28.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131108' until 09:55:27.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131200' until 09:56:39.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131087' until 09:57:54.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Ignoring stop at '131057' until 10:02:24.00 for vehicle 'bus_5:Hopital.22'.
+Warning: Number of stops for public transport line '5:Hopital' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131089' until 09:40:52.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131103' until 09:42:12.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131059' until 09:43:23.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131102' until 09:44:16.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131203' until 09:45:16.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131209' until 09:46:51.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131104' until 09:47:56.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131093' until 09:49:24.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131094' until 09:50:19.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131097' until 09:51:44.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131092' until 09:52:46.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131058' until 09:54:16.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131127' until 09:55:36.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131088' until 09:56:50.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131044' until 09:57:52.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131109' until 09:58:53.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131132' until 10:00:02.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Ignoring stop at '131110' until 10:00:57.00 for vehicle 'bus_6:Larvotto.22'.
+Warning: Number of stops for public transport line '6:Larvotto' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131084' until 09:41:14.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131210' until 09:42:17.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131081' until 09:43:18.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131111' until 09:44:18.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131083' until 09:45:16.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131052' until 09:46:26.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131051' until 09:47:26.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131060' until 09:48:18.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131063' until 09:49:33.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131064' until 09:51:30.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131133' until 09:52:38.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131061' until 09:53:40.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131123' until 09:54:32.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131119' until 09:56:12.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Ignoring stop at '131122' until 09:57:16.00 for vehicle 'bus_6:Fontvieille.22'.
+Warning: Number of stops for public transport line '6:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131171' until 09:41:48.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131173' until 09:42:56.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131174' until 09:44:13.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131162' until 09:45:36.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131177' until 09:47:09.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131178' until 09:48:07.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131180' until 09:49:25.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131182' until 09:50:29.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131185' until 09:51:37.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131186' until 09:52:35.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131188' until 09:53:47.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131116' until 09:55:21.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131043' until 09:58:54.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131190' until 10:02:06.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131191' until 10:03:40.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131194' until 10:05:01.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131161' until 10:05:58.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131157' until 10:07:23.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131156' until 10:08:28.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131154' until 10:09:28.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131151' until 10:10:27.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131146' until 10:11:51.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131149' until 10:13:03.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131148' until 10:13:58.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131143' until 10:15:03.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131142' until 10:16:32.00 for vehicle 'bus_100:Menton.22'.
+Warning: Ignoring stop at '131072' until 10:17:39.00 for vehicle 'bus_100:Menton.22'.
+Warning: Number of stops for public transport line '100:Menton' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131140' until 09:42:54.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131069' until 09:44:11.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131073' until 09:45:18.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131144' until 09:46:44.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131145' until 09:47:52.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131147' until 09:49:18.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131150' until 09:50:10.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131153' until 09:51:23.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131155' until 09:52:24.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131160' until 09:53:46.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131158' until 09:54:52.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131193' until 09:56:10.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131192' until 09:57:10.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131164' until 09:59:20.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131129' until 10:01:29.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131090' until 10:03:23.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131061' until 10:05:28.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131074' until 10:07:00.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131187' until 10:09:06.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131184' until 10:10:18.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131183' until 10:11:23.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131181' until 10:12:26.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131179' until 10:14:36.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131068' until 10:15:39.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131176' until 10:17:15.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131175' until 10:18:31.00 for vehicle 'bus_100:Nice.22'.
+Warning: Ignoring stop at '131172' until 10:19:53.00 for vehicle 'bus_100:Nice.22'.
+Warning: Number of stops for public transport line '100:Nice' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131112' until 09:42:53.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131049' until 09:44:27.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131137' until 09:45:23.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131070' until 09:46:12.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131113' until 09:47:09.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131204' until 09:47:58.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131108' until 09:48:56.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131200' until 09:50:08.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131087' until 09:51:23.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131118' until 09:52:41.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131055' until 09:53:59.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131116' until 09:56:01.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131119' until 09:59:00.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Ignoring stop at '131122' until 10:00:03.00 for vehicle 'bus_3:Fontvieille.22'.
+Warning: Number of stops for public transport line '3:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131104' until 09:44:04.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131093' until 09:45:57.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131094' until 09:46:53.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131061' until 09:48:11.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131123' until 09:49:02.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131115' until 09:50:26.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131026' until 09:52:29.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131105' until 09:53:35.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131057' until 09:54:31.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131056' until 09:55:42.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131106' until 09:56:44.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131201' until 09:57:42.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131107' until 09:58:42.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131124' until 09:59:55.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131120' until 10:00:40.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131099' until 10:01:37.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131021' until 10:02:31.00 for vehicle 'bus_3:Otto.22'.
+Warning: Ignoring stop at '131050' until 10:03:32.00 for vehicle 'bus_3:Otto.22'.
+Warning: Number of stops for public transport line '3:Otto' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131030' until 09:49:09.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Ignoring stop at '131038' until 09:50:33.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Ignoring stop at '131020' until 09:52:25.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Ignoring stop at '131019' until 09:57:45.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Ignoring stop at '131037' until 09:59:32.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Ignoring stop at '131029' until 10:00:49.00 for vehicle 'bus_M3:Hospital.23'.
+Warning: Number of stops for public transport line 'M3:Hospital' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131117' until 09:49:46.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131119' until 09:54:12.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131045' until 09:57:10.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131093' until 09:58:03.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131094' until 09:58:59.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131095' until 10:00:18.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131096' until 10:01:23.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131044' until 10:02:49.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131052' until 10:04:01.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131051' until 10:05:00.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131060' until 10:05:53.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131058' until 10:07:07.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131062' until 10:08:05.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131130' until 10:09:11.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131128' until 10:10:12.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Ignoring stop at '131126' until 10:11:22.00 for vehicle 'bus_1:SaintRoman.23'.
+Warning: Number of stops for public transport line '1:SaintRoman' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131167' until 09:50:47.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131134' until 09:52:01.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131125' until 09:53:23.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131129' until 09:54:20.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131135' until 09:55:31.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131063' until 09:56:52.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131064' until 09:58:49.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131133' until 09:59:56.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131061' until 10:00:59.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131123' until 10:01:50.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Ignoring stop at '131119' until 10:03:28.00 for vehicle 'bus_1:Monaco.23'.
+Warning: Number of stops for public transport line '1:Monaco' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131117' until 09:52:00.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131119' until 09:56:25.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131045' until 09:59:26.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131093' until 10:00:18.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131094' until 10:01:13.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131097' until 10:02:24.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131092' until 10:03:26.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131058' until 10:05:21.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131091' until 10:06:31.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131098' until 10:07:53.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131048' until 10:09:14.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131120' until 10:10:16.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131099' until 10:11:13.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131136' until 10:12:18.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Ignoring stop at '131050' until 10:13:10.00 for vehicle 'bus_2:Jardin.23'.
+Warning: Number of stops for public transport line '2:Jardin' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131138' until 09:53:12.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131049' until 09:54:37.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131139' until 09:55:16.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131070' until 09:56:21.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131113' until 09:57:20.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131080' until 09:58:40.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131202' until 10:00:03.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131063' until 10:01:37.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131064' until 10:03:35.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131133' until 10:04:46.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131061' until 10:06:09.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131123' until 10:06:59.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Ignoring stop at '131085' until 10:08:30.00 for vehicle 'bus_2:Monaco.23'.
+Warning: Number of stops for public transport line '2:Monaco' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131054' until 09:58:02.00 for vehicle 'train_M0:France.17'.
+Warning: Ignoring stop at '131032' until 10:05:52.00 for vehicle 'train_M0:France.17'.
+Warning: Ignoring stop at '131028' until 10:14:05.00 for vehicle 'train_M0:France.17'.
+Warning: Ignoring stop at '131114' until 10:22:11.00 for vehicle 'train_M0:France.17'.
+Warning: Ignoring stop at '131025' until 10:28:51.00 for vehicle 'train_M0:France.17'.
+Warning: Number of stops for public transport line 'M0:France' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131089' until 09:53:54.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131103' until 09:55:13.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131059' until 09:56:25.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131102' until 09:57:16.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131203' until 09:58:16.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131189' until 09:59:46.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131116' until 10:01:46.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131101' until 10:07:50.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131036' until 10:08:46.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131080' until 10:10:00.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131202' until 10:11:02.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131058' until 10:12:49.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131062' until 10:13:47.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131130' until 10:14:53.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131128' until 10:15:53.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Ignoring stop at '131126' until 10:17:04.00 for vehicle 'bus_4:SaintRoman.23'.
+Warning: Number of stops for public transport line '4:SaintRoman' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131086' until 09:54:30.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131082' until 09:56:22.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131164' until 09:57:24.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131134' until 09:58:34.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131125' until 09:59:56.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131129' until 10:00:55.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131135' until 10:02:06.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131091' until 10:03:24.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131098' until 10:04:45.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131048' until 10:06:04.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131100' until 10:07:11.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131046' until 10:08:16.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131047' until 10:09:18.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131119' until 10:11:57.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Ignoring stop at '131122' until 10:13:00.00 for vehicle 'bus_4:Fontvieille.23'.
+Warning: Number of stops for public transport line '4:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131084' until 09:55:20.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131210' until 09:56:24.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131081' until 09:57:25.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131111' until 09:58:26.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131083' until 09:59:23.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131052' until 10:00:32.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131051' until 10:01:31.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131060' until 10:02:23.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131058' until 10:04:17.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131091' until 10:05:40.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131098' until 10:06:58.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131048' until 10:08:17.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131204' until 10:09:28.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131108' until 10:10:27.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131200' until 10:11:39.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131087' until 10:12:54.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Ignoring stop at '131057' until 10:17:24.00 for vehicle 'bus_5:Hopital.23'.
+Warning: Number of stops for public transport line '5:Hopital' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131056' until 09:55:38.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131106' until 09:56:38.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131201' until 09:57:36.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131107' until 09:58:35.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131124' until 09:59:47.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131080' until 10:01:10.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131202' until 10:02:12.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131058' until 10:03:36.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131127' until 10:04:55.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131088' until 10:06:06.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131044' until 10:07:08.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131109' until 10:08:10.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131132' until 10:09:18.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Ignoring stop at '131110' until 10:10:15.00 for vehicle 'bus_5:Larvotto.23'.
+Warning: Number of stops for public transport line '5:Larvotto' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131089' until 09:55:52.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131103' until 09:57:12.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131059' until 09:58:23.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131102' until 09:59:16.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131203' until 10:00:16.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131209' until 10:01:51.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131104' until 10:02:56.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131093' until 10:04:24.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131094' until 10:05:19.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131097' until 10:06:44.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131092' until 10:07:46.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131058' until 10:09:16.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131127' until 10:10:36.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131088' until 10:11:50.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131044' until 10:12:52.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131109' until 10:13:53.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131132' until 10:15:02.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Ignoring stop at '131110' until 10:15:57.00 for vehicle 'bus_6:Larvotto.23'.
+Warning: Number of stops for public transport line '6:Larvotto' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131084' until 09:56:14.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131210' until 09:57:17.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131081' until 09:58:18.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131111' until 09:59:18.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131083' until 10:00:16.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131052' until 10:01:26.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131051' until 10:02:26.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131060' until 10:03:18.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131063' until 10:04:33.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131064' until 10:06:30.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131133' until 10:07:38.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131061' until 10:08:40.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131123' until 10:09:32.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131119' until 10:11:12.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Ignoring stop at '131122' until 10:12:16.00 for vehicle 'bus_6:Fontvieille.23'.
+Warning: Number of stops for public transport line '6:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131171' until 09:56:48.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131173' until 09:57:56.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131174' until 09:59:13.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131162' until 10:00:36.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131177' until 10:02:09.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131178' until 10:03:07.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131180' until 10:04:25.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131182' until 10:05:29.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131185' until 10:06:37.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131186' until 10:07:35.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131188' until 10:08:47.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131116' until 10:10:21.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131043' until 10:13:54.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131190' until 10:17:06.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131191' until 10:18:40.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131194' until 10:20:01.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131161' until 10:20:58.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131157' until 10:22:23.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131156' until 10:23:28.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131154' until 10:24:28.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131151' until 10:25:27.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131146' until 10:26:51.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131149' until 10:28:03.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131148' until 10:28:58.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131143' until 10:30:03.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131142' until 10:31:32.00 for vehicle 'bus_100:Menton.23'.
+Warning: Ignoring stop at '131072' until 10:32:39.00 for vehicle 'bus_100:Menton.23'.
+Warning: Number of stops for public transport line '100:Menton' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131140' until 09:57:54.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131069' until 09:59:11.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131073' until 10:00:18.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131144' until 10:01:44.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131145' until 10:02:52.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131147' until 10:04:18.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131150' until 10:05:10.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131153' until 10:06:23.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131155' until 10:07:24.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131160' until 10:08:46.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131158' until 10:09:52.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131193' until 10:11:10.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131192' until 10:12:10.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131164' until 10:14:20.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131129' until 10:16:29.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131090' until 10:18:23.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131061' until 10:20:28.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131074' until 10:22:00.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131187' until 10:24:06.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131184' until 10:25:18.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131183' until 10:26:23.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131181' until 10:27:26.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131179' until 10:29:36.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131068' until 10:30:39.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131176' until 10:32:15.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131175' until 10:33:31.00 for vehicle 'bus_100:Nice.23'.
+Warning: Ignoring stop at '131172' until 10:34:53.00 for vehicle 'bus_100:Nice.23'.
+Warning: Number of stops for public transport line '100:Nice' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131112' until 09:57:53.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131049' until 09:59:27.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131137' until 10:00:23.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131070' until 10:01:12.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131113' until 10:02:09.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131204' until 10:02:58.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131108' until 10:03:56.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131200' until 10:05:08.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131087' until 10:06:23.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131118' until 10:07:41.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131055' until 10:08:59.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131116' until 10:11:01.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131119' until 10:14:00.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Ignoring stop at '131122' until 10:15:03.00 for vehicle 'bus_3:Fontvieille.23'.
+Warning: Number of stops for public transport line '3:Fontvieille' does not match earlier definitions, ignoring schedule.
+Warning: Ignoring stop at '131104' until 09:59:04.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131093' until 10:00:57.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131094' until 10:01:53.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131061' until 10:03:11.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131123' until 10:04:02.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131115' until 10:05:26.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131026' until 10:07:29.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131105' until 10:08:35.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131057' until 10:09:31.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131056' until 10:10:42.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131106' until 10:11:44.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131201' until 10:12:42.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131107' until 10:13:42.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131124' until 10:14:55.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131120' until 10:15:40.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131099' until 10:16:37.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131021' until 10:17:31.00 for vehicle 'bus_3:Otto.23'.
+Warning: Ignoring stop at '131050' until 10:18:32.00 for vehicle 'bus_3:Otto.23'.
+Warning: Number of stops for public transport line '3:Otto' does not match earlier definitions, ignoring schedule.
+Warning: No connection between stop '1101' and edge '-152459#0' found.
+Warning: Person 'pedestrian_2-1_4757' walking from edge '153656' to edge '-152459#0' has a disconnect, time=36158.25.
+Simulation ended at time: 10:02:38.50.
+Performance:
+ Duration: 00:05:49.00
+ Real time factor: 0.453983
+ UPS: 28163.459666
+ UPS-Persons: 28.825774
+Vehicles:
+ Inserted: 38061 (Loaded: 55270)
+ Running: 15504
+ Waiting: 2
+Persons:
+ Inserted: 89 (Loaded: 341)
+ Running: 88
+Statistics (avg of 157):
+ RouteLength: 6529.85
+ Speed: 11.34
+ Duration: 618.62
+ WaitingTime: 72.91
+ TimeLoss: 151.15
+ DepartDelay: 0.03
+Bike Statistics (avg of 26):
+ RouteLength: 1926.63
+ Speed: 3.98
+ Duration: 521.40
+ WaitingTime: 96.94
+ TimeLoss: 137.14
+ DepartDelay: 0.00
+Pedestrian Statistics (avg of 1 walks):
+ RouteLength: 70.04
+ Duration: 36.00
+ TimeLoss: 3.96
+Ride Statistics (avg of 1 rides):
+ WaitingTime: 0.00
+ RouteLength: 5.03
+ Duration: 1.00
+ Bike: 1
+DijkstraRouter answered 392 queries and explored 199.14 edges on average.
+DijkstraRouter spent 0.03s answering queries (0.08ms on average).
+DijkstraRouter answered 34 queries and explored 13.24 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.00ms on average).
+DijkstraRouter answered 1 queries and explored 60.00 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.00ms on average).
+DijkstraRouter answered 17899 queries and explored 1764.59 edges on average.
+DijkstraRouter spent 6.90s answering queries (0.39ms on average).

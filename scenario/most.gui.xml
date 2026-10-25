@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Postavke prikaza za sumo-gui: auti kao oblici (3x veci), parkinzi magenta -->
+<viewsettings>
+    <scheme name="parking-vidljivo">
+        <vehicles vehicleQuality="2" vehicle_exaggeration="3" vehicle_minSize="1" showBlinker="true"/>
+        <additionals add_exaggeration="1" add_minSize="1"
+                     parkingAreaColor="255,0,255" parkingAreaColorSign="255,255,255"/>
+    </scheme>
+    <delay value="20"/>
+</viewsettings>
