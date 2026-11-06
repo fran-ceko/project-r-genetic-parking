@@ -72,3 +72,50 @@ preko parkinga vidi se zauzetost.
 ```
 
 S `run_sim.py --gui` oznake parkinga u sumo-gui uživo mijenjaju boju istom skalom.
+
+## Polazna statistika (`baseline.py`)
+
+```bash
+.venv/bin/python ga/baseline.py
+```
+
+Uspoređuje zadani plan iz `demand.csv` (svako vozilo na svoj originalni parking) sa stvarnim
+stanjem u SUMO-u u 12:00, nakon što su rerouteri preusmjerili vozila s punih parkinga.
+
+| | prepuni | vozila_viska | puni | prazni | std_omjera | hod_prosjek | hod_p95 |
+|---|---|---|---|---|---|---|---|
+| zadani plan | 22 | 7071 | 22 | 85 | 3.129 | 187 m | 473 m |
+| SUMO u 12:00 | 0 | 0 | 37 | 60 | 0.450 | 346 m | 917 m |
+
+## Brzi model (`simulator.py`)
+
+Umjesto SUMO-a (~8-9 min po satu) vožnje se raspoređuju u nekoliko sekundi: auta se obrađuju po
+vremenu dolaska, a mjesta se oslobađaju po vremenu odlaska (`until`).
+
+Pravilo odlučivanja za svako auto:
+- `kandidati` su `BROJ_NAJBLIZIH_PROMATRANIH_PARKINGA = 8` parkinga najbližih krajnjem odredištu
+  osobe (iz `poredak_parkinga`); ako nijedan nije slobodan, gleda se idućih 8 najbližih itd.
+- parking je slobodan ako je `zauzetost_parkinga + 1 <= kapacitet * 0.95` (5 % mjesta ostaje rezerva)
+- bira se parking s najmanjom ocjenom
+  `tezina_hod * hod / 1000 + tezina_popunjenost * zauzetost_parkinga / kapacitet` (hod u km)
+
+Parking se broji kao `puni` kad u njega po tom pravilu više ne može ući nijedno auto
+(`zauzetost + 1 > kapacitet * 0.95`).
+Zadani `parking_id` iz `demand.csv` pravilo ne koristi.
+
+```bash
+.venv/bin/python ga/simulator.py
+```
+
+| (tezina_hod, tezina_popunjenost) | prepuni | puni | prazni | std_omjera | hod_prosjek | hod_p95 |
+|---|---|---|---|---|---|---|
+| (1, 0) | 0 | 33 | 67 | 0.412 | 137 m | 275 m |
+| (1, 0.5) | 0 | 6 | 64 | 0.340 | 136 m | 282 m |
+| (1, 0.8) | 0 | 1 | 64 | 0.313 | 142 m | 304 m |
+| (1, 1) | 0 | 0 | 64 | 0.302 | 146 m | 316 m |
+| (1, 2) | 0 | 0 | 63 | 0.280 | 161 m | 353 m |
+| (1, 5) | 0 | 0 | 63 | 0.260 | 191 m | 408 m |
+
+Za ovaj scenarij odabrane su težine **(1, 0.8)**: samo jedan parking dođe do granice od 95 %
+(i dalje ima 5 % slobodnih mjesta), a prosječni hod ostaje ispod 150 m. S dvije težine bitan
+je samo njihov omjer, pa genetski algoritam ima smisla tek kad pravilo dobije više svojstava.
