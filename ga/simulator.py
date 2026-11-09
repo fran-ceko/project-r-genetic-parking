@@ -21,11 +21,24 @@ def napravi_promet(D, P):    #sve sto simulaciji treba za jednu verziju prometa
         red_odlazaka=np.argsort(odlazak),     # auti sortirani po vremenu odlaska
     )
 
+def najveca_zauzetost(dodjela, promet):   #najveci broj auta istovremeno na svakom parkingu
+    n = len(dodjela)
+    vremena = np.concatenate([promet["dolazak"], promet["odlazak"]])
+    promjene = np.concatenate([np.ones(n, dtype=int), -np.ones(n, dtype=int)])
+    parkinzi = np.concatenate([dodjela, dodjela])
+    trenutno = np.zeros(len(promet["kapacitet"]), dtype=int)
+    najveca = np.zeros(len(promet["kapacitet"]), dtype=int)
+    for dogadaj in np.lexsort((promjene, vremena)):     #kod istog vremena prvo odlazak, kao u simuliraj
+        parking = parkinzi[dogadaj]
+        trenutno[parking] += promjene[dogadaj]
+        najveca[parking] = max(najveca[parking], trenutno[parking])
+    return najveca
+
 def metrike(dodjela, promet):   #saljemo sve voznje i racunamo metriku za njih
     kapacitet = promet["kapacitet"]
     hod = promet["hod"]
     n = len(dodjela)
-    zauzetost = np.bincount(dodjela, minlength=len(kapacitet))
+    zauzetost = najveca_zauzetost(dodjela, promet)
     omjer = zauzetost / kapacitet
     pjesacenje = []
     for i in range(n):
