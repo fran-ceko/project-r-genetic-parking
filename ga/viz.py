@@ -1,7 +1,7 @@
 """Prikaz popunjenosti parkinga na karti, s klizačem kroz vrijeme.
 
   python ga/viz.py                                   # spremljena stanja 05-13 h (bez simulacije)
-  python ga/viz.py ga/out/occupancy_08h_original.csv  # log iz run_sim.py
+  python ga/viz.py ga/out/occupancy_05h_stock_420min.csv  # log iz skaliranje_sumo.py
   python ga/viz.py a.csv b.csv                       # usporedba dva pokretanja jedno do drugog
   python ga/viz.py a.csv --time 08:30 --save slika.png --print   # bez prozora, + popis punih
 """
@@ -16,7 +16,7 @@ from parking import viz
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("logs", nargs="*", help="occupancy_*.csv iz run_sim.py (bez = spremljena stanja)")
+    ap.add_argument("logs", nargs="*", help="occupancy_*.csv iz skaliranje_sumo.py (bez = spremljena stanja)")
     ap.add_argument("--time", help="HH:MM početni trenutak (zadano: zadnji)")
     ap.add_argument("--save", help="spremi PNG umjesto otvaranja prozora")
     ap.add_argument("--print", action="store_true", help="ispiši pune parkinge u tom trenutku")

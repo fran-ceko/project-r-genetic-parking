@@ -46,15 +46,6 @@ def extract_net_lines(net):
     return np.array(segs, dtype=np.float32)
 
 
-def extract_neighbors():
-    """Rerouter liste iz scenarija: za svaki parking alternativni parkinzi poredani po udaljenosti."""
-    rows = []
-    for rr in ET.parse(paths.PARKING_ADD).getroot().iter("rerouter"):
-        for rank, alt in enumerate(rr.iter("parkingAreaReroute")):
-            rows.append(dict(parking_id=rr.get("id"), rank=rank, alt_parking_id=alt.get("id")))
-    return pd.DataFrame(rows)
-
-
 def extract_demand(net):
     """Sve vožnje (auto/motor) koje završavaju na parkingu.
 
@@ -142,17 +133,12 @@ def extract_all():
     parkings = extract_parkings(net)
     parkings.to_csv(os.path.join(paths.DATA_DIR, "parkings.csv"), index=False)
     np.save(os.path.join(paths.DATA_DIR, "net_lines.npy"), extract_net_lines(net))
-    extract_neighbors().to_csv(os.path.join(paths.DATA_DIR, "parking_neighbors.csv"), index=False)
     print("Parkinzi: %d, ukupni kapacitet %d" % (len(parkings), parkings.capacity.sum()))
 
     print("Čitam potražnju (pedestrian.rou.xml)...")
     demand = extract_demand(net)
     demand.to_csv(os.path.join(paths.DATA_DIR, "demand.csv"), index=False)
     print("Vožnji do parkinga: %d" % len(demand))
-
-    xy = parkings[["x", "y"]].to_numpy()
-    np.save(os.path.join(paths.DATA_DIR, "parking_dist.npy"),
-            np.linalg.norm(xy[:, None, :] - xy[None, :, :], axis=2))
 
     print("Čitam spremljena stanja (tko je gdje parkiran / na putu)...")
     extract_state_snapshots().to_csv(os.path.join(paths.DATA_DIR, "state_snapshots.csv"), index=False)
@@ -170,10 +156,6 @@ def _csv(name, **kw):
 
 def load_parkings():
     return _csv("parkings.csv", dtype={"parking_id": str})
-
-
-def load_neighbors():
-    return _csv("parking_neighbors.csv", dtype={"parking_id": str, "alt_parking_id": str})
 
 
 def load_demand(t_from=None, t_to=None):
@@ -201,10 +183,6 @@ def load_initial_occupancy(hour):
 def load_net_lines():
     """Segmenti mreže [n, 2, 2] za crtanje (matplotlib LineCollection)."""
     return np.load(os.path.join(paths.DATA_DIR, "net_lines.npy"))
-
-
-def load_parking_dist():
-    return np.load(os.path.join(paths.DATA_DIR, "parking_dist.npy"))
 
 
 def walk_distances(demand, parkings):

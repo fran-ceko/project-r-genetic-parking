@@ -1,7 +1,7 @@
 """Vizualizacija popunjenosti parkinga: karta (boja = popunjenost, crveno = pun) + broj punih kroz vrijeme.
 
 Ulaz je "occupancy" tablica sa stupcima time, parking_id, occupancy, capacity
-(log iz run_sim.py ili occupancy_from_states() za spremljena stanja 05-13 h).
+(log iz skaliranje_sumo.py ili occupancy_from_states() za spremljena stanja 05-13 h).
 """
 import numpy as np
 import pandas as pd
@@ -127,14 +127,42 @@ class OccupancyViewer:
                                        family="monospace", transform=self.lax.transAxes)
 
         self._legend_bar()
-        sax = self.fig.add_axes([0.1, 0.03, 0.8, 0.03], facecolor=GRID)
+        sax = self.fig.add_axes([0.1, 0.045, 0.8, 0.03], facecolor=GRID)
         self.slider = Slider(sax, "vrijeme", 0, len(self.times) - 1, valinit=len(self.times) - 1, valstep=1,
                              color=BLUE_RAMP[3])
         self.slider.valtext.set_visible(False)
         self.slider.on_changed(lambda v: self.show(int(v)))
+
+        # Puni sati na klizaču: oznaka + natpis ispod; tipke ←/→ = minuta, ↑/↓ = sljedeći/prethodni puni sat.
+        self.hour_idx = np.where(self.times % 3600 == 0)[0]
+        for k in self.hour_idx:
+            sax.axvline(k, color=INK, lw=1.2, zorder=5)
+            self.fig.text(0.1 + 0.8 * k / max(len(self.times) - 1, 1), 0.02, hhmm(self.times[k]),
+                          ha="center", va="center", fontsize=8, color=INK_2)
+        for key in ("keymap.back", "keymap.forward"):
+            plt.rcParams[key] = [k for k in plt.rcParams[key] if k not in ("left", "right")]
+        self.fig.canvas.mpl_connect("key_press_event", self._on_key)
+        self.fig.text(0.9, 0.095, "←/→ minuta   ↑/↓ puni sat", ha="right", va="center", fontsize=8, color=INK_2)
+
         self.hover = None
         self.fig.canvas.mpl_connect("motion_notify_event", self._on_move)
         self.show(len(self.times) - 1)
+
+    def _on_key(self, ev):
+        ti = int(self.slider.val)
+        if ev.key == "right":
+            ti = min(ti + 1, len(self.times) - 1)
+        elif ev.key == "left":
+            ti = max(ti - 1, 0)
+        elif ev.key == "up":
+            later = self.hour_idx[self.hour_idx > ti]
+            ti = later[0] if len(later) else ti
+        elif ev.key == "down":
+            earlier = self.hour_idx[self.hour_idx < ti]
+            ti = earlier[-1] if len(earlier) else ti
+        else:
+            return
+        self.slider.set_val(ti)
 
     def _legend_bar(self):
         from matplotlib.colors import LinearSegmentedColormap

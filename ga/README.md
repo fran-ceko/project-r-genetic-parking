@@ -20,9 +20,7 @@ curl -sSfL https://bootstrap.pypa.io/get-pip.py | .venv/bin/python
 | datoteka | sadržaj |
 |---|---|
 | `parkings.csv` | 127 parkinga: `parking_id, edge, lane, capacity, x, y` |
-| `parking_neighbors.csv` | alternativni parkinzi iz SUMO rerouter-a, po udaljenosti (`rank`) |
 | `net_lines.npy` | oblik cestovne mreže (za crtanje karte) |
-| `parking_dist.npy` | matrica zračnih udaljenosti parking-parking [127x127] |
 | `demand.csv` | 18 110 vožnji do parkinga: `veh_id, vtype, depart, until, parking_id` (originalni), `dest_edge, dest_x, dest_y` (krajnje odredište osobe), `route_length, est_travel_time` |
 | `state_snapshots.csv` | za svaki sat 05-13: tko je parkiran gdje (`parked`) i tko je na putu (`driving`) |
 
@@ -36,18 +34,19 @@ occ = data.load_initial_occupancy(8)        # zauzetost u 8:00 iz spremljenog st
 W = data.walk_distances(D, P)               # [vožnja x parking] udaljenost do odredišta (m)
 ```
 
-## Provjera u simulaciji (`run_sim.py`)
+## Provjera u simulaciji (`skaliranje_sumo.py`)
 
 ```bash
-.venv/bin/python ga/run_sim.py --hour 8 --minutes 60 --policy original      # SUMO kako je
-.venv/bin/python ga/run_sim.py --hour 8 --minutes 60 --assignment moja_dodjela.csv --no-rerouters
-.venv/bin/python ga/run_sim.py --hour 8 --minutes 10 --gui                           # sumo-gui
+.venv/bin/python ga/skaliranje_sumo.py 1.0 stock       # zadani promet, SUMO kako je (rerouteri)
+.venv/bin/python ga/skaliranje_sumo.py 1.0 pravilo     # zadani promet, parking bira pravilo
+.venv/bin/python ga/skaliranje_sumo.py 2.0 pravilo     # dvostruko vise prometa
+.venv/bin/python ga/skaliranje_sumo.py 1.0 pravilo 60  # samo prvih 60 min (zadano 420 = 5-12 h)
 ```
 
-Logovi u `ga/out/`: `occupancy_*.csv` (zauzetost svake minute) i `vehicles_*.csv`
-(dodijeljen i stvarni parking za svako vozilo). `--no-rerouters` isključuje SUMO-ovo automatsko
-preusmjeravanje s punih parkinga, tako da se vidi stvarni učinak vlastite dodjele.
-`moja_dodjela.csv` ima stupce `veh_id,parking_id`. Jedan sat simulacije traje ~8-9 min.
+Simulacija krece iz spremljenog stanja u 5:00. FAKTOR 1.0 je zadani promet, a vise od 1 dodaje
+kopije postojecih voznji. Logovi idu u `ga/out/skaliranje/`: `occupancy_*.csv` (zauzetost svake
+minute), `vehicles_*.csv` (zadani, odabrani i stvarni parking za svako vozilo) i `rezultat_*.json`
+(metrike u 12:00). Kod "pravilo" su rerouteri iskljuceni. Jedan sat simulacije traje ~8-9 min.
 
 Vlastita politika u Pythonu (npr. online odluke):
 
@@ -66,21 +65,16 @@ preko parkinga vidi se zauzetost.
 
 ```bash
 .venv/bin/python ga/viz.py                                         # spremljena stanja 05-13 h
-.venv/bin/python ga/viz.py ga/out/occupancy_08h_original.csv       # log iz run_sim.py
+.venv/bin/python ga/viz.py ga/out/occupancy_05h_stock_420min.csv  # log iz simulacije
 .venv/bin/python ga/viz.py ga/out/occupancy_A.csv ga/out/occupancy_B.csv   # usporedba
 .venv/bin/python ga/viz.py LOG.csv --time 08:30 --save slika.png --print   # PNG + popis punih
 ```
 
-S `run_sim.py --gui` oznake parkinga u sumo-gui uživo mijenjaju boju istom skalom.
+## Polazna statistika
 
-## Polazna statistika (`baseline.py`)
-
-```bash
-.venv/bin/python ga/baseline.py
-```
-
-Uspoređuje zadani plan iz `demand.csv` (svako vozilo na svoj originalni parking) sa stvarnim
-stanjem u SUMO-u u 12:00, nakon što su rerouteri preusmjerili vozila s punih parkinga.
+Ispisuje se na kraju `genetski_algoritam.py`, zajedno s rezultatom pravila. Uspoređuje zadani plan
+iz `demand.csv` (svako vozilo na svoj originalni parking) sa stvarnim stanjem u SUMO-u u 12:00,
+nakon što su rerouteri preusmjerili vozila s punih parkinga.
 
 | | prepuni | vozila_viska | puni | prazni | std_omjera | hod_prosjek | hod_p95 |
 |---|---|---|---|---|---|---|---|

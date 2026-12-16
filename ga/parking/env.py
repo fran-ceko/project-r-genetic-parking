@@ -172,15 +172,3 @@ class ParkingSim:
 
     def close(self):
         self.traci.close()
-
-
-# ---------------------------------------------------------------- primjeri politika
-
-def policy_original(sim, veh_id):
-    """Ne mijenja ništa (originalni parking + SUMO rerouteri ako su uključeni)."""
-    return None
-
-
-def policy_from_assignment(assignment):
-    """Politika iz gotove dodjele {veh_id: parking_id} (npr. rješenje GA-a)."""
-    return lambda sim, veh_id: assignment.get(veh_id)
